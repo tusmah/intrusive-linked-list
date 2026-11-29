@@ -1,0 +1,12 @@
+[package]
+name = "intrusive-linked-list"
+version = "0.1.0"
+edition = "2024"
+description = "An allocation-free intrusive doubly linked list for no_std Rust"
+readme = "README.md"
+
+[dependencies]
+
+[[bench]]
+name = "operations"
+harness = false
