@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 description = "An allocation-free intrusive doubly linked list for no_std Rust"
 readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/tusmah/intrusive-linked-list"
 
 [dependencies]
 

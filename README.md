@@ -274,3 +274,11 @@ are inlined into direct pointer loads/stores and conditional branches; panic
 calls are confined to invariant/error paths. `cargo asm`'s `target/<profile>/deps`
 lookup is incompatible with this environment's Cargo artifact layout, so the
 generated `.s` file must be inspected directly.
+
+## License
+
+Licensed under either of these at your option:
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+  <https://www.apache.org/licenses/LICENSE-2.0>)
+- MIT license ([LICENSE-MIT](LICENSE-MIT))
